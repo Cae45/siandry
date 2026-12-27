@@ -1,0 +1,2 @@
+<footer class="kaki"><svg class="ombak" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#286a70" d="M0 30Q300 80 620 40T1440 30V90H0z"/></svg>
+<div class="wadah"><a class="merek" href="{{ route('home') }}">@include('partials.ikon', ['nama' => 'mesin'])<span>SIANDRY<small>Laundry Bu Elvi Faridah</small></span></a><p>Sistem Manajemen Laundry, proyek GH Jaya Abadi · <a href="{{ route('login') }}">Masuk admin</a></p></div></footer>
